@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechHub - Інтернет магазин електроніки №1 в Україні</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+     
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Tech<span>Hub</span></h1>
+                 
+            </div>
+            <div class="header-actions">
+ 
+            </div>
+        </div>
+        <nav>
+            <div class="container">
+                <ul class="main-menu">
+                    <li><a href="#"><i class="fas fa-home"></i> Головна</a></li>
+                    <li class="mega-menu">
+                        <a href="#"><i class="fas fa-mobile-alt"></i> Смартфони</a>
+                         
+                    </li>
+                    <li><a href="#"><i class="fas fa-laptop"></i> Ноутбуки</a></li>
+                    <li><a href="#"><i class="fas fa-tablet-alt"></i> Планшети</a></li>
+                    <li><a href="#"><i class="fas fa-tv"></i> Телевізори</a></li>
+                    <li><a href="#"><i class="fas fa-headphones"></i> Аксесуари</a></li>
+                    <li><a href="#"><i class="fas fa-gamepad"></i> Ігрові</a></li>
+                    <li><a href="#"><i class="fas fa-percent"></i> Акції</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Slider -->
+        <section class="hero-slider">
+            <div class="slide active">
+                <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Ноутбуки та смартфони">
+                <div class="slide-content">
+                    <h2>НОВИЙ СЕЗОН ТЕХНІКИ</h2>
+                    <p>Отримайте знижку до 25% на всі ноутбуки та смартфони</p>
+                    <a href="#" class="btn btn-large">Купити зараз</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="MacBook Pro">
+                <div class="slide-content right">
+                    
+                    <h2>MacBook Pro M2</h2>
+                    <p>Найпотужніший ноутбук від Apple</p>
+                    <a href="#" class="btn btn-large">Дізнатись більше</a>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="next"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="slider-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="categories">
+            <div class="container">
+                <h2 class="section-title"><span>Категорії товарів</span></h2>
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Смартфони">
+                        <div class="category-info">
+                            <h3>Смартфони</h3>
+                            <p>Понад 500 моделей</p>
+                            <a href="#" class="btn btn-outline">Перейти <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="category-card">
+                        <img src="https://images.unsplash.com/photo-1593642702821-c8da6771f0c6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Ноутбуки">
+                        <div class="category-info">
+                            <h3>Ноутбуки</h3>
+                            <p>Для роботи та ігор</p>
+                            <a href="#" class="btn btn-outline">Перейти <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="category-card">
+                        <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Планшети">
+                        <div class="category-info">
+                            <h3>Планшети</h3>
+                            <p>Для навчання та розваг</p>
+                            <a href="#" class="btn btn-outline">Перейти <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="category-card">
+                        <img src="https://images.unsplash.com/photo-1571415060716-baff5f717c37?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Телевізори">
+                        <div class="category-info">
+                            <h3>Телевізори</h3>
+                            <p>4K, 8K, Smart TV</p>
+                            <a href="#" class="btn btn-outline">Перейти <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="featured-products">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span>Популярні товари</span></h2>
+                     
+                </div>
+                <div class="products-grid">
+                    <div class="product-card">
+                         
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1607936854279-55e8a4c64888?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="iPhone 15 Pro">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Смартфони</div>
+                            <h3 class="product-title">Apple iPhone 15 Pro 256GB</h3>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="reviews">(124 відгуки)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">54 999 ₴</span>
+                                <span class="old-price">64 999 ₴</span>
+                            </div>
+                            <button class="add-to-cart"><i class="fas fa-shopping-cart"></i> В кошик</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-badges">
+                            <span class="badge bestseller">Хіт продаж</span>
+                        </div>
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Samsung Galaxy S23 Ultra">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Смартфони</div>
+                            <h3 class="product-title">Samsung Galaxy S23 Ultra 12/512GB</h3>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="reviews">(89 відгуків)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">49 999 ₴</span>
+                            </div>
+                            <button class="add-to-cart"><i class="fas fa-shopping-cart"></i> В кошик</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                
+                        <div class="product-image">
+                            <img src="https://tehnokrat.ua/wp-content/uploads/2023/01/MBP14-2023-Silver-1.jpg" alt="MacBook Pro 14">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Ноутбуки</div>
+                            <h3 class="product-title">Apple MacBook Pro 14" M2 Pro 16/512GB</h3>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="reviews">(67 відгуків)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">89 999 ₴</span>
+                            </div>
+                            <button class="add-to-cart"><i class="fas fa-shopping-cart"></i> В кошик</button>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+ 
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1592155931584-901ac15763e3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="PlayStation 5">
+                            <div class="product-actions">
+                                <button class="quick-view"><i class="fas fa-eye"></i></button>
+                                <button class="add-to-wishlist"><i class="far fa-heart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <div class="product-category">Ігрові консолі</div>
+                            <h3 class="product-title">Sony PlayStation 5 + 2 джойстики</h3>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="reviews">(142 відгуки)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">25 999 ₴</span>
+                                <span class="old-price">32 499 ₴</span>
+                            </div>
+                            <button class="add-to-cart"><i class="fas fa-shopping-cart"></i> В кошик</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner -->
+        <section class="promo-banner">
+            <div class="container">
+                <div class="banner-content">
+                    <h2>АКЦІЯ! ЗНИЖКА 30%</h2>
+                    <p>На всі навушники та акустичні системи</p>
+                    <a href="#" class="btn btn-white">Купити зараз</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Arrivals -->
+        <section class="new-arrivals">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title"><span>Нові надходження</span></h2>
+ 
+                </div>
+                <div class="products-grid">
+                    <!-- Product cards similar to featured products -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Brands -->
+        <section class="brands">
+            <div class="container">
+                <h2 class="section-title"><span>Популярні бренди</span></h2>
+                <div class="brands-grid">
+                    <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple"></div>
+                    <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/2/24/Samsung_Logo.svg" alt="Samsung"></div>
+                    <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/a/ae/Xiaomi_logo_%282021-%29.svg" alt="Xiaomi"></div>
+                    <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Sony_logo_%282017%29.svg" alt="Sony"></div>
+                    <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Microsoft_logo_%282012%29.svg" alt="Microsoft"></div>
+                    <div class="brand-item"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Hewlett_Packard_Enterprise_logo_%282016%29.svg" alt="HP"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="features">
+            <div class="container">
+                <div class="feature">
+                    <div class="feature-icon"><i class="fas fa-truck"></i></div>
+                    <h3>Безкоштовна доставка</h3>
+                    <p>При замовленні від 5000 ₴ по всій Україні</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Офіційна гарантія</h3>
+                    <p>Від 12 до 36 місяців на всі товари</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon"><i class="fas fa-credit-card"></i></div>
+                    <h3>Оплата частинами</h3>
+                    <p>До 24 місяців без відсотків</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon"><i class="fas fa-store"></i></div>
+                    <h3>30 магазинів</h3>
+                    <p>По всій Україні для самовивозу</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog -->
+        <section class="blog">
+            <div class="container">
+                <h2 class="section-title"><span>Останні новини</span></h2>
+                <div class="blog-grid">
+                    <article class="blog-post">
+                        <div class="post-image">
+                            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Новинки Apple">
+                            <div class="post-date">
+                                <span class="day">15</span>
+                                <span class="month">Чер</span>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <h3><a href="#">Огляд нових MacBook Pro з процесором M2</a></h3>
+                            <p>Розбираємо всі переваги нових ноутбуків від Apple та порівнюємо з попереднім поколінням...</p>
+                            <a href="#" class="read-more">Читати далі <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-post">
+                        <div class="post-image">
+                            <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Топ планшетів">
+                            <div class="post-date">
+                                <span class="day">10</span>
+                                <span class="month">Чер</span>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <h3><a href="#">Топ-5 планшетів 2023 року для навчання</a></h3>
+                            <p>Який планшет вибрати для студента? Порівняння моделей від різних виробників за різними критеріями...</p>
+                            <a href="#" class="read-more">Читати далі <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-post">
+                        <div class="post-image">
+                            <img src="https://images.unsplash.com/photo-1571415060716-baff5f717c37?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&q=80" alt="Телевізори">
+                            <div class="post-date">
+                                <span class="day">05</span>
+                                <span class="month">Чер</span>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <h3><a href="#">Як вибрати ідеальний телевізор для кімнати?</a></h3>
+                            <p>Розмір, роздільна здатність, технології - на що звернути увагу при виборі телевізора...</p>
+                            <a href="#" class="read-more">Читати далі <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-column">
+                    <h3>Про магазин</h3>
+                    <p>TechHub - лідер серед інтернет-магазинів електроніки в Україні. Ми пропонуємо якісну техніку за доступними цінами з офіційною гарантією.</p>
+    
+                </div>
+  
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="copyright">
+                    <p>&copy; 2025 TechHub. Всі права захищені.</p>
+                </div>
+                 
+            </div>
+        </div>
+    </footer>
+
+   
+
+    <!-- Mobile Menu Button -->
+    <div class="mobile-menu-btn">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
